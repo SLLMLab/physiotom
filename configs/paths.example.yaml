@@ -1,0 +1,18 @@
+# PhysioToM paths. Copy to configs/paths.yaml and edit. Leave out a dataset you do not have: its items are skipped.
+work_dir: ./work        # derived data (4-Hz signals, frames, built items, model outputs). Never redistribute it.
+workers: 4              # CPU processes for signal processing
+
+datasets:               # folder layouts: docs/DATASETS.md
+  mahnob: /data/MAHNOB-HCI
+  case:   /data/CASE
+  amigos: /data/AMIGOS
+  deap:   /data/DEAP/data_original          # s01.bdf ... + participant_ratings.csv + video_list.csv
+  popane: /data/POPANE                      # <Film>.zip, Baselines.zip
+  wesad:  /data/WESAD
+  ceap:   /data/CEAP-360VR
+  avdos:  /data/AVDOS-VR                    # Dataset_AVDOSVR_postprocessed.csv
+
+videos:                 # stimulus videos (frames for Tasks 2 and 3); MAHNOB-HCI clips come from the dataset itself
+  case:  /data/videos/case                  # clips/<name>.mp4 or full uploads <name>.mp4
+  ceap:  /data/videos/ceap360vr             # V1-...mp4 ... V8-...mp4
+  avdos: /data/videos/avdos                 # 01.mp4 ...
